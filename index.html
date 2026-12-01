@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courser Birding Tours India</title>
+<meta name="description" content="Expert-led birding and wildlife tours across India's forests, wetlands, deserts, grasslands and mountains.">
+<style>
+:root{--ink:#151515;--bg:#fff;--muted:#5d6560;--green:#2f6b3f;--green-d:#1f4a2b;--sand:#f4f1ea;--accent:#e0a526;--line:#e4e1d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:50}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo img{height:32px;width:auto}
+nav ul{list-style:none;display:flex;gap:6px;align-items:center}
+nav li{position:relative}
+nav a.l{display:block;padding:8px 14px;font-size:15px;font-weight:500;border-radius:6px}
+nav a.l:hover{background:#262626}
+.dd{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;color:var(--ink);border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,.2);padding:8px}
+.dd a{display:block;padding:8px 12px;border-radius:6px;font-size:14px}
+.dd a:hover{background:var(--sand)}
+nav li:hover .dd{display:block}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;font-size:15px;transition:.2s}
+.btn-p{background:var(--accent);color:#1b1b1b}
+.btn-p:hover{background:#f0b937}
+.btn-o{border:2px solid #fff;color:#fff}
+.btn-o:hover{background:#fff;color:var(--ink)}
+.btn-g{background:var(--green);color:#fff}
+.btn-g:hover{background:var(--green-d)}
+.lang{font-size:13px;border:1px solid #444;border-radius:6px;padding:5px 10px;background:#1d1d1d;color:#fff}
+.burger{display:none;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
+
+section{padding:80px 0}
+.head{max-width:700px;margin-bottom:38px}
+.head h2{font-size:clamp(28px,4vw,40px);line-height:1.2;margin:8px 0 12px}
+.head p{color:var(--muted)}
+.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:13px;color:var(--green);font-weight:700}
+
+/* FOUNDER (top) */
+.top{background:linear-gradient(120deg,var(--green-d),#2b5d38);color:#fff;padding:64px 0 72px}
+.founder-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.founder{text-align:center}
+.founder img{width:100%;max-width:380px;margin:0 auto;border-radius:18px;box-shadow:0 20px 44px rgba(0,0,0,.35);aspect-ratio:4/5;object-fit:cover;object-position:center top;background:#2b5d38;border:4px solid rgba(255,255,255,.15)}
+.founder h3{margin-top:18px;font-size:24px}
+.founder span{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.top .eyebrow{color:var(--accent)}
+.top h1{font-size:clamp(30px,5vw,50px);line-height:1.12;margin:10px 0 18px}
+.top p{color:#e3ece5;margin-bottom:14px;font-size:17px}
+.top .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+
+/* attractions */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);transition:.25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(0,0,0,.1)}
+.card .ph{height:150px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.card .bd{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:19px}
+.card p{font-size:14.5px;color:var(--muted);flex:1}
+.card a.more{color:var(--green);font-weight:600;font-size:14px}
+.g1{background:linear-gradient(135deg,#2f6b3f,#7fb069)}
+.g2{background:linear-gradient(135deg,#1c3b5a,#5b8db8)}
+.g3{background:linear-gradient(135deg,#8a5a1c,#e0a526)}
+.g4{background:linear-gradient(135deg,#4a2c5e,#9a6fb5)}
+.g5{background:linear-gradient(135deg,#7a2d2d,#d1795a)}
+.g6{background:linear-gradient(135deg,#1f5a55,#5cc2b5)}
+.bg-sand{background:var(--sand)}
+
+/* about details */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.two p{margin-bottom:14px;color:#343a36}
+.services{list-style:none;display:grid;gap:10px;margin:10px 0 24px}
+.services li{padding-left:28px;position:relative}
+.services li::before{content:"🐦";position:absolute;left:0;font-size:15px}
+.mv{display:grid;gap:18px}
+.mv div{background:#fff;border-radius:14px;padding:24px;border:1px solid var(--line)}
+.mv h4{color:var(--green);margin-bottom:6px;font-size:18px}
+
+/* stories */
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.story{border-left:4px solid var(--accent);background:#fff;padding:22px;border-radius:0 12px 12px 0;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.story small{color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.story h3{margin:6px 0;font-size:19px}
+.story p{color:var(--muted);font-size:14.5px}
+
+.band{background:linear-gradient(120deg,var(--green-d),var(--green));color:#fff;text-align:center}
+.band h2{font-size:clamp(26px,4vw,38px);max-width:760px;margin:0 auto 14px}
+.band p{max-width:640px;margin:0 auto 26px;color:#dbe8de}
+
+.news{display:flex;gap:10px;max-width:520px;margin-top:14px}
+.news input{flex:1;padding:13px;border-radius:999px;border:0;font-size:15px}
+
+footer{background:var(--ink);color:#c7cec9;padding:60px 0 24px;font-size:14.5px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+footer h4{color:#fff;margin-bottom:14px;font-size:16px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:var(--accent)}
+.copy{border-top:1px solid #2b2b2b;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+.fab{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#1b1b1b;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25);z-index:60}
+
+@media(max-width:900px){
+ nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--ink);padding:12px 20px 20px}
+ nav.open{display:block}
+ nav ul{flex-direction:column;align-items:stretch}
+ .dd{position:static;display:block;background:transparent;box-shadow:none;color:#cfd6d1;padding:0 0 0 14px}
+ .dd a:hover{background:#262626}
+ .burger{display:block}
+ .founder-grid,.two{grid-template-columns:1fr;gap:34px}
+ .fgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){.fgrid{grid-template-columns:1fr}.news{flex-direction:column}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <nav id="nav">
+    <ul>
+      <li><a class="l" href="#top">Home</a></li>
+      <li><a class="l" href="#founder">About ▾</a>
+        <div class="dd">
+          <a href="#founder">Our Founder</a>
+          <a href="#about">About &amp; Services</a>
+          <a href="#mission">Mission &amp; Vision</a>
+        </div></li>
+      <li><a class="l" href="#attractions">Tourist Attractions</a></li>
+      <li><a class="l" href="#themes">Travel Themes</a></li>
+      <li><a class="l" href="https://courserbirdingtoursindia.com/category/?category=wildlife-travel">Category ▾</a>
+        <div class="dd"><a href="https://courserbirdingtoursindia.com/category/?category=wildlife-travel">Wildlife Travel</a></div></li>
+      <li><a class="l" href="https://courserbirdingtoursindia.com/contact-page/">Contact</a></li>
+      <li><span class="lang">English / Gujarati</span></li>
+    </ul>
+  </nav>
+</div></header>
+
+<main id="top">
+
+<!-- 1. FOUNDER AT THE TOP -->
+<div class="top" id="founder"><div class="wrap founder-grid">
+  <div class="founder">
+    <!-- Single founder photo only -->
+    <img src="https://courserbirdingtoursindia.com/media/mosa_ji_1_cw5pc8e.webp" alt="Founder of Courser Birding Tours India">
+    <h3>Founder</h3>
+    <span>Courser Birding Tours India</span>
+  </div>
+  <div>
+    <div class="eyebrow">Meet our founder</div>
+    <h1>Courser Birding Tours India</h1>
+    <p>The Courser Birding Tours India is a specialized wildlife and bird-watching tour company based in India, focused on unique and memorable birding experiences for nature enthusiasts, researchers, photographers and travelers from around the world.</p>
+    <p>We organize carefully planned tours across India's forests, wetlands, deserts, grasslands and mountain regions. With more than 1,300 bird species in India, our expert-guided, responsible tours help you explore that biodiversity.</p>
+    <div class="cta">
+      <a class="btn btn-p" href="#attractions">See Tourist Attractions</a>
+      <a class="btn btn-o" href="https://courserbirdingtoursindia.com/contact-page/">Plan My Trip</a>
+    </div>
+  </div>
+</div></div>
+
+<!-- 2. TOURIST ATTRACTIONS (right after founder intro) -->
+<section id="attractions">
+<div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Tourist attractions</div>
+    <h2>Where we take you</h2>
+    <p>Famous parks, sanctuaries and landscapes for rare wetland and grassland birds and wider wildlife.</p>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="ph g1">Chambal</div><div class="bd"><h3>Chambal</h3><p>Rare wetland and grassland birds, and a favourite for wildlife photography.</p><a class="more" href="https://courserbirdingtoursindia.com/contact-page/">Enquire →</a></div></div>
+    <div class="card"><div class="ph g2">Rajasthan</div><div class="bd"><h3>Keoladeo National Park</h3><p>A renowned wetland sanctuary known for its birdlife.</p><a class="more" href="https://courserbirdingtoursindia.com/contact-page/">Enquire →</a></div></div>
+    <div class="card"><div class="ph g3">Assam</div><div class="bd"><h3>Kaziranga National Park</h3><p>A famous wildlife area with rich grassland and wetland habitats.</p><a class="more" href="https://courserbirdingtoursindia.com/contact-page/">Enquire →</a></div></div>
+    <div class="card"><div class="ph g4">Open country</div><div class="bd"><h3>Deserts &amp; Grasslands</h3><p>Specialist birding in India's dry and open habitats.</p><a class="more" href="https://courserbirdingtoursindia.com/contact-page/">Enquire →</a></div></div>
+    <div class="card"><div class="ph g5">Highlands</div><div class="bd"><h3>Mountain Regions</h3><p>High-altitude birding with expert local guides.</p><a class="more" href="https://courserbirdingtoursindia.com/contact-page/">Enquire →</a></div></div>
+    <div class="card"><div class="ph g6">Forests</div><div class="bd"><h3>Forests &amp; Sanctuaries</h3><p>Naturalist-guided tours through wildlife sanctuaries across India.</p><a class="more" href="https://courserbirdingtoursindia.com/contact-page/">Enquire →</a></div></div>
+  </div>
+</div>
+</section>
+
+<!-- 3. THEMES / SERVICES -->
+<section class="bg-sand" id="themes">
+<div class="wrap two" id="about">
+  <div>
+    <div class="eyebrow">Our services</div>
+    <div class="head" style="margin-bottom:14px"><h2>Tours designed around what you love</h2></div>
+    <p>We work with experienced naturalists and local guides who know the species, habitats and conservation practices, with a firm commitment to sustainable tourism that supports local communities.</p>
+    <ul class="services">
+      <li>Bird-watching tours across different regions of India</li>
+      <li>Customized birding trips for individuals, families and research groups</li>
+      <li>Wildlife photography tours for nature photographers</li>
+      <li>Guided tours with expert naturalists and birding guides</li>
+      <li>National park and sanctuary tours, such as Keoladeo and Kaziranga</li>
+      <li>Travel planning and itinerary design for birding enthusiasts</li>
+      <li>Accommodation, transportation and local logistics</li>
+    </ul>
+    <a class="btn btn-g" href="https://courserbirdingtoursindia.com/contact-page/">Enquire now</a>
+  </div>
+  <div class="mv" id="mission">
+    <div><h4>Our Mission</h4><p style="margin:0">To provide world-class birding and wildlife travel experiences while promoting conservation, environmental awareness and responsible tourism.</p></div>
+    <div><h4>Our Vision</h4><p style="margin:0">To become one of the leading bird-watching tour companies in India and internationally, recognized for exceptional guiding, sustainable practices and contributions to wildlife conservation.</p></div>
+  </div>
+</div>
+</section>
+
+<!-- STORIES -->
+<section id="stories">
+<div class="wrap">
+  <div class="head">
+    <div class="eyebrow">Stories</div>
+    <h2>Latest from the field</h2>
+  </div>
+  <div class="stories">
+    <article class="story"><small>Wildlife Travel · March 18, 2026</small><h3>The Majestic Tiger: King of the Jungle</h3><p>A look at India's iconic big cat and where to see it.</p><p style="margin-top:8px"><a style="color:var(--green);font-weight:600" href="https://courserbirdingtoursindia.com/blog-detail/the-majestic-tiger-king-of-the-jungle">Read more →</a></p></article>
+    <article class="story"><small>Chambal</small><h3>Rare Wetland and Grassland Birds</h3><p>Why the Chambal landscape draws birders and photographers.</p><p style="margin-top:8px"><a style="color:var(--green);font-weight:600" href="https://courserbirdingtoursindia.com/category/?category=wildlife-travel">Browse the blog →</a></p></article>
+  </div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+  <h2>Responsible tourism so nature thrives for generations</h2>
+  <p>We promote environmentally responsible travel that supports local communities and helps protect natural habitats.</p>
+  <a class="btn btn-p" href="https://courserbirdingtoursindia.com/contact-page/">Talk to our team</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+  <div class="fgrid">
+    <div>
+      <img src="https://courserbirdingtoursindia.com/media/logo_gwYirf0.webp" alt="Courser Birding Tours India" style="height:36px;margin-bottom:14px">
+      <p>Specialized birding and wildlife tours across India.</p>
+      <h4 style="margin-top:20px">Newsletter</h4>
+      <form class="news" onsubmit="event.preventDefault();this.innerHTML='<span>Thanks for subscribing!</span>'">
+        <input type="email" required placeholder="Your email"><button class="btn btn-p" type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div><h4>Explore</h4><ul><li><a href="#attractions">Tourist attractions</a></li><li><a href="#themes">Services</a></li><li><a href="#stories">Stories</a></li><li><a href="https://courserbirdingtoursindia.com/category/?category=wildlife-travel">Wildlife Travel</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#founder">Founder</a></li><li><a href="#mission">Mission &amp; Vision</a></li></ul></div>
+    <div><h4>Get in touch</h4><ul><li><a href="https://courserbirdingtoursindia.com/contact-page/">Contact page</a></li><li>English · Gujarati</li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 Courser Birding Tours India</span><a href="#top">Back to top ↑</a></div>
+</div>
+</footer>
+
+<a class="fab" href="https://courserbirdingtoursindia.com/contact-page/">Enquire Now</a>
+</body>
+</html>
